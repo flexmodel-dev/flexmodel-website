@@ -2,14 +2,29 @@
 
 # 运维部署
 
-## 运行模式
+## Docker Compose 部署
 
-Flexmodel 支持两种运行模式：
+Flexmodel 服务端默认使用 `cjbi/flexmodel-server:latest`。已有部署若在 `.env` 中指定了原生镜像，升级时请将
+`FLEXMODEL_SERVER_IMAGE` 改为此 JVM 镜像。
 
-- **JVM 模式** — 标准 Java 运行时，支持动态类加载，适合开发调试
-- **Native 模式** — GraalVM Native Image 编译的原生可执行文件，毫秒级启动，内存占用降低 80%，推荐生产环境使用
+首次部署时，在项目根目录执行以下命令，在启动服务前按需配置 `.env`。
 
-详见 [Native 编译](./native-image) 文档。
+```bash
+cd deploy/docker-compose
+cp .env.template .env
+docker compose pull
+docker compose up -d
+```
+
+## 从源码构建
+
+安装 Java 25 后，在项目根目录使用 Maven Wrapper 构建。部署时需保留整个 `quarkus-app` 目录。
+
+```bash
+./flexmodel-server/mvnw clean package -pl flexmodel-server -am -DskipTests
+cd flexmodel-server
+java -jar target/quarkus-app/quarkus-run.jar
+```
 
 ## 部署要求
 

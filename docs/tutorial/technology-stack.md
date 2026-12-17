@@ -6,7 +6,7 @@ sidebar_position: 999
 
 ## 后端技术栈
 
-Java 25、Maven、Quarkus 3、Agroal、Jackson、Lombok、graphql-java、Byte Buddy、JavaCC、quickjs4j、JWT（Auth0）
+Java 25、Maven、Quarkus 4、Agroal、Jackson、Lombok、graphql-java、Byte Buddy、JavaCC、quickjs4j、JWT（Auth0）
 
 ## 前端技术栈
 

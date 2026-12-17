@@ -24,7 +24,6 @@ Flexmodel 正在持续演进，以下是我们的发展规划。路线图按阶�
 | **任务调度 (Job)**       | 内置触发器与作业执行引擎，支持 Cron、延时及事件驱动调度                              | 2024      |
 | **对象存储 (Storage)**   | 统一抽象本地/S3/OSS 存储，完整 S3 实现（AWS SDK v2）                                 | 2024–2025 |
 | **MCP Server**           | 21 个 MCP Tools（Project/Modeling/Data/Function），基于 Quarkus MCP Server HTTP 扩展 | 2025      |
-| **Native 编译**          | GraalVM Native Image 支持，原生可执行文件，毫秒级启动，内存降低 80%                  | 2026      |
 | **边缘函数 (Functions)** | Deno Functions Runtime + Worker 隔离执行，多文件源码编辑和模板系统                   | 2025–2026 |
 
 ---
